@@ -45,7 +45,7 @@ REACTOME_GMT = RESOURCES_DIR / "Reactome_2022.gmt"
 OUTPUT_DIR = BASE_DIR / "results"
 FIG_DIR = OUTPUT_DIR / "figures"
 
-# Sample/channel columns for the two conditions being compared
+# Sample/channel columns for the two conditions being compared change it according to your data
 GROUP_A_LABEL = "Tuni"
 GROUP_A_CHANNELS = ["Intensity Tuni_1", "Intensity Tuni_2", "Intensity Tuni_3"]
 GROUP_B_LABEL = "Ctrl"
