@@ -1,0 +1,21 @@
+Proteins quantified: 1093
+Significant (|log2FC|>0.5, padj<0.05): 307 up, 212 down
+
+Top PPI hub proteins among significant glycoproteins:
+  SRSF1: degree=26, log2FC=1.01, regulation=up
+  NOP58: degree=24, log2FC=0.85, regulation=up
+  PABPC1: degree=24, log2FC=-0.79, regulation=down
+  RPL4: degree=23, log2FC=0.82, regulation=up
+  PES1: degree=23, log2FC=0.70, regulation=up
+
+Top enriched terms:
+  [GO_MF/up] RNA Binding (GO:0003723) (padj=9.16e-04)
+  [GO_CC/up] Intracellular Non-Membrane-Bounded Organelle (GO:0043232) (padj=2.10e-02)
+  [GO_CC/up] Nucleolus (GO:0005730) (padj=2.10e-02)
+  [GO_CC/up] Nuclear Lumen (GO:0031981) (padj=2.10e-02)
+  [GO_CC/up] Mitochondrial Membrane (GO:0031966) (padj=2.10e-02)
+  [GO_CC/up] Mitochondrial Matrix (GO:0005759) (padj=7.16e-02)
+  [GO_CC/up] Organelle Inner Membrane (GO:0019866) (padj=8.41e-02)
+  [GO_CC/up] Small-Subunit Processome (GO:0032040) (padj=8.51e-02)
+  [Reactome/up] Metabolism Of Amino Acids And Derivatives R-HSA-71291 (padj=1.01e-01)
+  [GO_MF/up] Guanyl Ribonucleotide Binding (GO:0032561) (padj=1.29e-01)
